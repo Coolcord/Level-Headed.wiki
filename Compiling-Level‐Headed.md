@@ -1,9 +1,9 @@
 # Preparing the Environment
 Level-Headed is written in C++ with Qt. This should compile without issues on Windows, Mac, and Linux. In order to compile Level-Headed, Qt will need to be installed on your specified platform.
 
-If you're using Windows, Qt can be installed via a download from [here](https://www.qt.io/download). Make sure to install QtCreator and MinGW, as that will make compiling Level-Headed easy. 
+If you're using Windows, Qt can be installed via a download from [here](https://www.qt.io/download). Make sure to install Qt Creator and MinGW, as that will make compiling Level-Headed easy. 
 
-If you're using Linux, QtCreator is probably available in your repository (e.g. on Arch, you can install it with the command "pacman -S qtcreator").
+If you're using Linux, Qt Creator is probably available in your repository (e.g. on Arch, you can install it with the command "pacman -S qtcreator").
 
 Next, you'll need to pull the source code down. In order for all the features of Level-Headed to work properly, source code from some other repositories will be necessary. The following commands will prepare the folders and pull down the necessary code.
 
@@ -42,7 +42,7 @@ Level-Headed_Project/
 ```
 
 # Compiling
-Once the environment is prepared and the source code is ready, the projects can be opened in QtCreator. Run QtCreator and open the following project files. When asked what configuration to use, MinGW is recommended, but others may work fine.
+Once the environment is prepared and the source code is ready, the projects can be opened in Qt Creator. Run Qt Creator and open the following project files. When asked what configuration to use, MinGW is recommended, but others may work fine.
 
 ```
 Level-Headed/Level-Headed/Level-Headed.pro

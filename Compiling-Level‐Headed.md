@@ -81,6 +81,6 @@ Level-Headed/
 
 If you're on Mac or Linux, the folder structure will be mostly the same, but note that Mac and Linux use *.so files instead of *.dll, so keep that in mind when copying the plugins over.
 
-If you're on Windows, Level-Headed.exe may need a few additional plugins from Qt to run on its own. These can be copied from the bin folder inside of your Qt installation.
+If you're on Windows, Level-Headed.exe may need a few additional DLL files from Qt to run on its own. These can be copied from the bin folder inside of your Qt installation (e.g. Qt/5.11.1/mingw53_32/bin). Place these DLL files in the same directory as Level-Headed.exe.
 
 At this point, if you did everything correctly, Level-Headed should run properly! From here, you'll need to acquire and install a SMB1 ROM if you want to play the levels in the SMB1 engine. Once you do that, you can start generating games!

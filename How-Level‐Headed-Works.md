@@ -9,3 +9,6 @@ Interpreter plugins bridge the gap between Generators and Writers. The main func
 
 ## Writer Plugins
 Writer plugins handle writing the actual game. In the case of SMB1, the "SMB1_Writer" plugin is what handles hacking the ROM itself. Writer plugins expect data to be sent to them from an Interpreter in order to function.
+
+# The "SMB1_Compliance" Format
+The "SMB1_Compliance" format is a human readable text format that is theoretically compatible with nearly any Mario game or platformer due to its simplicity. Levels are broken up into three major sections: a Header section, an Objects section, and an Enemies section. All x coordinates are relative while y coordinates are absolute. In theory, literally any side scrolling platformer could work within these simple limitations.

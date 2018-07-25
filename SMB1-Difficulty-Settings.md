@@ -7,11 +7,14 @@ Starting lives can be set independently from the difficulty. Feel free to increa
 # God Mode
 This exists for debugging purposes, but I decided to leave it in the game, as it's a fun cheat. Mario is permanently invincible. There is unlimited time. Mario has infinite midair jumps. Fireballs will also kill everything on screen.
 
+# Timer Speed
+A value of "Seconds" will make the timer count down in actual seconds. The time running out music will play when 40 seconds are left on the clock. "Original" will prevent this change.
+
 # Standard Difficulties
 * **Very Easy**: Mario will start in a fully powered up state with every room change or at the start of every level. The difficulty curve is the most relaxed here. This mode has no Hammer Bros, Fire Bros, or auto scrolling levels.
 * **Easy**: Enemies behave similar to how they did in the original game. This mode has no Hammer Bros or Fire Bros. Auto scrolling levels are introduced in this difficulty.
-* **Normal**: The default difficulty. Lakitus throw their eggs in an arc. There is a chance that their eggs will either bounce or break into Spinies. There is a chance that there will be auto scrolling levels or Fire Bros.
-* **Hard**: Some enemies are slightly faster. Red Piranha Plant are introduced in this difficulty and they behave the same as in SMB2J. The difficulty curve introduces some enemies spawners in some areas that don't exist on Normal difficulty. Enemies will also continue to spawn if a Lakitu is active.
+* **Normal**: The default difficulty. Lakitus throw their eggs in an arc. There is a chance that there will be auto scrolling levels or Fire Bros.
+* **Hard**: Some enemies are slightly faster. Red Piranha Plant are introduced in this difficulty and they behave the same as in SMB2J. The difficulty curve introduces some enemies spawners in some areas that don't exist on Normal difficulty. Enemies will also continue to spawn if a Lakitu is active. There is a chance that Lakitu Spiny Eggs will either bounce or break into Spinies.
 * **Very Hard**: Enemies are faster and the difficulty curve is more aggressive. Black Piranha Plants are introduced in this difficulty, as they are very quick and aggressive.
 * **Brutal**: Enemies move at their fastest possible speeds. The difficulty curve won't hold off for long before throwing everything at the player.
 
@@ -47,6 +50,11 @@ Bullet Time replaces most vertical blocks with Bullet Bill Cannons. This does no
 
 ## Hammer Time
 Hammer Time replaces a certain percentage of enemies with Hammer Bros. On normal difficulty, this is around 20% of the enemies. Hammer Time also affects Bloopers. If the Fire Bros. complimentary hack is used, they will be replaced with Fire Bros. instead of Hammer Bros. Hammer Time does not affect Auto Scrolling levels.
+
+## Lakitu Settings
+* **Disable All Other Enemies When a Lakitu Spawns:** Enabling this option will prevent the generator from placing enemies when a Lakitu is active.
+* **Fix Lakitu Throw Arc:** This options fixes the x velocity when Lakitus throw their eggs. This was Nintendo's original intended behavior, but there was a bug that caused the x velocity to be set to 0. Turning this option off will restore the original (bugged) behavior.
+* **Spiny Egg Behavior:** In the original game, Spiny Eggs hatch into Spinies when they hit the ground. The original behavior is used when "Normal" is selected. When "Bouncy" is selected, Spiny Eggs no longer hatch and they will bounce instead. This can make Lakitus a pretty challenging foe if combined with "Fix Lakitu Throw Arc".
 
 ## Walking Hammer Bros.
 This option makes Hammer Bros. walk towards Mario while throwing Hammers. Under the hood, it activates by world number, so it may not activate precisely on the difficulty level specified.

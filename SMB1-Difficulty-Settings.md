@@ -31,6 +31,7 @@ This option will randomly generate a difficulty curve and randomly choose which 
 
 # Custom Difficulty
 If this setting is chosen, the difficulty curve can be modified by hand. Features can be activated from the start of the game or completely disabled.
+
 ## How Difficulty Scaling Works
 Each level has a difficulty rating from 1-10 where 1 is the easiest (beginning of the game) and 10 is the hardest (end of the game). The settings will be enabled once the generator reaches the specified difficulty rating.
 
@@ -40,3 +41,9 @@ Examples:
 * A value of 6 will be enabled half way through the game.
 * A value of 10 will be enabled 90% into the game.
 * A value of 11 will never be enabled for the entire game.
+
+## Bullet Time
+Bullet Time replaces most vertical blocks with Bullet Bill Cannons. This does not affect underwater levels.
+
+## Hammer Time
+Hammer Time replaces a certain percentage of enemies with Hammer Bros. On normal difficulty, this is around 20% of the enemies. Hammer Time also affects Bloopers. If the Fire Bros. complimentary hack is used, they will be replaced with Fire Bros. instead of Hammer Bros. Hammer Time does not affect Auto Scrolling levels.

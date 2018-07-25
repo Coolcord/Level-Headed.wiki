@@ -10,26 +10,10 @@ Next, you'll need to pull the source code down. In order for all the features of
 ```
 mkdir Level-Headed_Project
 cd Level-Headed_Project
-mkdir Level-Headed
-mkdir Level-Headed_Data
-mkdir Hexagon
-mkdir Sequential_Archive
-cd Level-Headed
-git init
-git remote origin https://github.com/Coolcord/Level-Headed.git
-git pull origin master
-cd ../Level-Headed_Data
-git init
-git remote origin https://github.com/Coolcord/Level-Headed.git
-git pull origin master
-cd ../Hexagon
-git init
-git remote add origin https://github.com/Coolcord/Hexagon.git
-git pull origin master
-cd ../Sequential_Archive
-git init
-git remote add origin https://github.com/Coolcord/Sequential_Archive.git
-cd ..
+git clone https://github.com/Coolcord/Level-Headed.git
+git clone https://github.com/Coolcord/Level-Headed_Data.git
+git clone https://github.com/Coolcord/Hexagon.git
+git clone https://github.com/Coolcord/Sequential_Archive.git
 ```
 
 After running these commands, your folder structure should look like this:

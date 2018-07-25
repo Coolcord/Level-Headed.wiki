@@ -14,7 +14,7 @@ Run Hexagon.exe. Go to options and enable both of these settings:
 * Skip checksum when creating patch
 * Skip comments when creating patch
 
-With both of these options checked, you can now create a Hexagon Patch that will be compatible with Level-Headed. To create a Hexagon patch, go to Patch -> Create Patch. Choose the original file (e.g. an unmodified copy of SMB1). Now choose the file that has the custom graphics or music. Once selected, a Hexagon Patch will be created. This new patch can be placed in the Graphics or Music folder that was unpacked previously.
+With both of these options checked, you can now create a Hexagon Patch that will be compatible with Level-Headed. If you need to convert from another patch format to .hexp, [read this](https://github.com/Coolcord/Hexagon/wiki/How-to-Convert-Other-Patch-Formats-(e.g.-.ips,-.bps,-.ppf,-etc.)-to-.hexp). Otherwise, to create a Hexagon patch, go to Patch -> Create Patch. Choose the original file (e.g. an unmodified copy of SMB1). Now choose the file that has the custom graphics or music. Once selected, a Hexagon Patch will be created. This new patch can be placed in the Graphics or Music folder that was unpacked previously.
 
 # Packing
 Run SAM.exe again, click "Pack" and choose the directory that you wish to pack back into an archive. Make sure to choose the proper directory when repacking, as it can be easy to accidentally choose a sub-folder instead. Simply overwrite the previous file, and you're done! Level-Headed should now be able to load your custom patch.

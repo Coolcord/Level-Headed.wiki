@@ -47,3 +47,6 @@ Bullet Time replaces most vertical blocks with Bullet Bill Cannons. This does no
 
 ## Hammer Time
 Hammer Time replaces a certain percentage of enemies with Hammer Bros. On normal difficulty, this is around 20% of the enemies. Hammer Time also affects Bloopers. If the Fire Bros. complimentary hack is used, they will be replaced with Fire Bros. instead of Hammer Bros. Hammer Time does not affect Auto Scrolling levels.
+
+## Walking Hammer Bros.
+This option makes Hammer Bros. walk towards Mario while throwing Hammers. Under the hood, it activates by world number, so it may not activate precisely on the difficulty level specified.

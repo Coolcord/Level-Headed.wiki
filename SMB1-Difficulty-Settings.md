@@ -21,7 +21,7 @@ A value of "Seconds" will make the timer count down in actual seconds. The time 
 # Gimmicky Difficulties
 * **Original**: Based on Normal difficulty. For the purists out there who don't want any additional ASM hacks to be thrown into the mix.
 * **Original with some Auto Scroll**: Based on Normal difficulty. For the purists out there who don't want any enemy behavior or gameplay modifications, but also want some auto scrolling levels to mix things up.
-* **Walk in the Park**: There are no enemies. At all.
+* **Walk in the Park**: There are no enemies. At all. This exists for debugging purposes, but it also helps expose how much of a difference enemies can have on the difficulty.
 * **Just Keep Scrolling**: Based on Normal difficulty. All levels will auto scroll. Due to this, there will probably be no hammer bros, fire bros, or Lakitus in any of the levels.
 * **Riddled with Bullets**: Based on Hard difficulty. Bullet Bills will be shot at Mario on every level. Bullet Bill Cannons will also spawn from the start, so there may end up being many Bullet Bills on screen.
 * **Lakitu's Challenge**: Based on Hard difficulty. A Lakitu will follow Mario throughout every level. Killing it won't keep it away from you for long. The Lakitu eggs may either bounce or break into Spinies, so be prepared for either situation!

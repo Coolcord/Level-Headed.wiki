@@ -37,4 +37,24 @@ Underwater | Uncommon | 9.09%
 Bridge | Common | 18.18%
 Island | Common | 18.18%
 
-Currently, Level-Headed does not care what kind of level came before or what will come after. These statistics won't be noticeable in a small sample size (e.g. 1 or 2 games), but after playing long enough, the numbers should work themselves out.
+Here's what happens when everything is set to Very Common:
+
+Level Type | Commonality | Chance
+---------- | ----------- | ---------
+Standard Overworld | Very Common | 20.00%
+Underground | Very Common | 20.00%
+Underwater | Very Common | 20.00%
+Bridge | Very Common | 20.00%
+Island | Very Common | 20.00%
+
+And here's another configuration:
+
+Level Type | Commonality | Chance
+---------- | ----------- | ---------
+Standard Overworld | Very Common | 47.06%
+Underground | Common | 23.53%
+Underwater | Rare | 5.88%
+Bridge | Uncommon | 11.76%
+Island | Uncommon | 11.76%
+
+Currently, Level-Headed does not care what kind of level came before or what will come after. These statistics may not be noticeable in a small sample size (e.g. a couple of games), but after playing long enough, the numbers should work themselves out.

@@ -49,7 +49,7 @@ Examples:
 Bullet Time replaces most vertical blocks with Bullet Bill Cannons. This does not affect underwater levels.
 
 ## Hammer Time
-Hammer Time replaces a certain percentage of enemies with Hammer Bros. On normal difficulty, this is around 20% of the enemies. Hammer Time also affects Bloopers. If the Fire Bros. complimentary hack is used, they will be replaced with Fire Bros. instead of Hammer Bros. Hammer Time does not affect Auto Scrolling levels.
+Hammer Time replaces a certain percentage of enemies with Hammer Bros. On normal difficulty, this is around 10% of the enemies. On hard difficulty, this is around 20%. Hammer Time also affects Bloopers. If the Fire Bros. complimentary hack is used, they will be replaced with Fire Bros. instead of Hammer Bros. Hammer Time does not affect Auto Scrolling levels.
 
 ## Lakitu Settings
 * **Disable All Other Enemies When a Lakitu Spawns:** Enabling this option will prevent the generator from placing enemies when a Lakitu is active.

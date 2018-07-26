@@ -4,6 +4,8 @@ As of v0.3.0, the difficulty curve does not affect levels or their construction.
 # Lives
 Starting lives can be set independently from the difficulty. Feel free to increase them if the game feels too difficult. The life counter maxes out at 99 and the game engine has been modified to reflect this change. Infinite lives can also be set, but bear in mind that this will eliminate the need to collect coins or 1-ups.
 
+Permadeath mode can also be enabled, preventing the ability to gain any lives or use the A+Start continue cheat. If Mario dies at all in Permadeath mode, it's a game over, and restarting at World 1-1 will be required.
+
 # God Mode
 This exists for debugging purposes, but I decided to leave it in the game, as it's a fun cheat. Mario is permanently invincible. There is unlimited time. Mario has infinite midair jumps. Fireballs will also kill everything on screen.
 

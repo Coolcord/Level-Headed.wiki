@@ -288,7 +288,7 @@ WORLD_8_LEVEL_4 "Level_2_3.lvl"
 WORLD_5_LEVEL_2 "Level_2_4.lvl"
 ======================================================================
 ```
-First off, it's important to note that the filename of the .map file must match the folder name. This folder must then be placed into Level-Headed's Levels folder under the "SMB1" directory. Each set of levels should only have one .map file.
+First off, it's important to note that the filename of the .map file must match the game name (e.g. "SMB1.map"). Levels must be placed into Level-Headed's Levels folder under the "SMB1" directory.
 
 In the final section of the .map file, there is a series of room slots (also known as level slots) followed by a level script. The order is important, as it determines which order the player will play through the levels. Levels can be repeated by simply declaring the same level slot again as shown. It is important to note that the SMB1 engine can only support up to 36 levels, so keep that in mind when writing a .map file. Worlds don’t need to have any specific number of levels in them, but a world will end after the player touches an axe. Finally, the element to follow the level slot is the filename of the level script. This can be named anything, but keep in mind that it must be in the same folder as the .map file.
 

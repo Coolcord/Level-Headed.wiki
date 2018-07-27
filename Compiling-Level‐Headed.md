@@ -26,7 +26,7 @@ Level-Headed_Project/
 ```
 
 # Compiling
-Once the environment is prepared and the source code is ready, the projects can be opened in Qt Creator. Run Qt Creator and open the following project files. When asked what configuration to use, MinGW is recommended, but others may work fine.
+Once the environment is prepared and the source code is ready, the projects can be opened in Qt Creator. Run Qt Creator and open the following project files. When asked what configuration to use, MinGW is recommended, but others may work fine. Open each project file below via File -> Open File or Project...
 
 ```
 Level-Headed/Level-Headed/Level-Headed.pro

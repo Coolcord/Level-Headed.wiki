@@ -38,7 +38,7 @@ Sequential_Archive/Sequential_Archive/Sequential_Archive.pro
 Change each project setting from "Debug" to "Release". Then, click "Build" -> "Rebuild All" to compile. If everything is set up correctly, the projects will start compiling! This process will take a few minutes.
 
 # Packing Graphics and Music Archives
-Next, the graphics and music archives will need to be created. This can be done with SAM (Sequential Archive Manager), a graphical interface for interacting with Sequential Archives. Run SAM, click "Pack", and select the "Graphics" folder that can be found in "Level-Headed_Data". This should generate a "Graphics.sa" file. Next, select the "Music" folder that is also in "Level-Headed_Data". This will generate the "Music.sa" file.
+Next, the graphics and music archives will need to be created. This can be done with [SAM (Sequential Archive Manager)](https://github.com/Coolcord/Sequential_Archive), a graphical interface for interacting with Sequential Archives. Run SAM, click "Pack", and select the "Graphics" folder that can be found in "Level-Headed_Data". This should generate a "Graphics.sa" file. Next, select the "Music" folder that is also in "Level-Headed_Data". This will generate the "Music.sa" file.
 
 # Creating the Runtime Directory
 Finally, we can setup the runtime folder. Create the necessary folders and copy the files over to match the tree below. The runtime folder structure should look like this when finished:

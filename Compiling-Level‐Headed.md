@@ -33,7 +33,6 @@ Level-Headed/SMB1/SMB1_Compliance_To_SMB1/SMB1_Compliance_To_SMB1.pro
 Level-Headed/SMB1/SMB1_Writer/SMB1_Writer.pro
 Hexagon/Hexagon/Hexagon.pro
 Sequential_Archive/Sequential_Archive/Sequential_Archive.pro
-Sequential_Archive/Sequential_Archive_Manager/Sequential_Archive_Manager.pro
 ```
 
 Change each project setting from "Debug" to "Release". Then, click "Build" -> "Rebuild All" to compile. If everything is set up correctly, the projects will start compiling! This process will take a few minutes.

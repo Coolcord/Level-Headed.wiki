@@ -168,7 +168,7 @@ s from 2 to 8. For these to function properly, a pipe pointer will be necessary.
 * **Red_Cheep_Cheep x y difficulty**: This is just a single Cheep-Cheep – not a spawner. Review the "Swimming_Cheep_Cheep_Spawner" object or enemy if this is not what you want.
 * **Podoboo x difficulty**
 * **Piranha_Plant x y difficulty**: Piranha plants do not need to be placed in pipes on the SMB1 engine. In the SMB1 engine,the first level has no piranha plants. After that, piranha plants will automatically spawn in pipes. This enemy can be used to spawn a piranha plant outside of a pipe.
-* **Lakitu x y difficulty**: Lakitus will stay at whatever y coordinate they are placed at. The SMB1 engine normally places them at y coordinate 1, but any y coordinate will work.
+* **Lakitu x y difficulty**: Lakitus will stay at whatever y coordinate they are placed at. The SMB1 engine normally places them at y coordinate 1, but any y coordinate will work. Lakitus behave similar to spawners and will obey the "Cancel_Spawner" object.
 * **Spiny x y difficulty**
 * **Bowser_Fire_Spawner x**: This enemy obeys the "Cancel_Spawner" object.
 * **Swimming_Cheep_Cheep_Spawner x**: This enemy can only be used in levels with the "Underwater" attribute. This behaves in a very similar manner to the "Swimming_Cheep_Cheep_Spawner" object. It also obeys the "Cancel_Spawner" object.

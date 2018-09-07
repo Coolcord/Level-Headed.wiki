@@ -16,4 +16,4 @@ Level-Headed.exe -i SMB1_Compliance_To_SMB1 -s "It Plays Itself"
 # Configuration
 Level-Headed's previously used settings are saved in a "Config" folder. These settings are loaded whenever the program launches via GUI or command line. If no config file is found, the default settings will be loaded. Settings can be easily changed by launching in GUI mode and clicking "Configure Settings". The settings will be saved to the config file on program exit.
 
-Alternatively, these config files can be edited by hand. To edit them, simply open the config file for the specified plugin (e.g. "./Config/SMB1_Compliance_To_SMB1.cfg") in a text editor.
+Alternatively, these config files can be edited by hand. To edit them, simply open the config file for the specified plugin (e.g. "./Config/SMB1_Compliance_To_SMB1.cfg") in a text editor. As of v0.3.1, config file settings are loaded in a _very specific order_. The variable names before the "=" are simply there for documentation, so don't reorder anything! This will likely change in the future.

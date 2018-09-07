@@ -1,4 +1,4 @@
-_As of v0.3.1, Level-Headed includes command line support. For now, support is basic, but functional._
+_As of v0.3.1, Level-Headed includes command line support. For now, support is basic, but functional. GUI components (such as message boxes and file dialogs) may still be used in some circumstances if things aren't configured properly or if an error occurs._
 
 # Commands
 In order to function, Level-Headed needs to know what interpreter plugin to use. Consequently, each command _must_ start with the -i [interpreter plugin] flag. The specified interpreter plugin should be named exactly the same as the plugin in the "./Plugins/Interperters" folder, but without the extension.

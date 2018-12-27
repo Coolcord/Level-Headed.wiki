@@ -12,6 +12,7 @@ git clone https://github.com/Coolcord/Level-Headed.git
 git clone https://github.com/Coolcord/Level-Headed_Data.git
 git clone https://github.com/Coolcord/Hexagon.git
 git clone https://github.com/Coolcord/Sequential_Archive.git
+git clone https://github.com/Coolcord/C_Common_Code.git
 ```
 
 After running these commands, your folder structure should look like this:
@@ -21,6 +22,7 @@ Level-Headed_Project/
 --> Level-Headed_Data
 --> Hexagon
 --> Sequential_Archive
+--> C_Common_Code
 ```
 
 # Compiling

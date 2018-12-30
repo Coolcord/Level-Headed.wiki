@@ -17,7 +17,7 @@ Super Mario Bros. + Duck Hunt (U).nes | 1306a0286248a0851005464d7ec8d785 d821fb9
 Super Mario Bros. + Duck Hunt + World Class Track Meet (U).nes | 87f93e3f88563bcf4355ef1384a00521 5f11fc50bfc5d164188cae495f59eb65
 
 # Partial Support
-The ROMs below can't take advantage of all of Level-Headed's features. Graphics, music, powerups, and ASM hacks such as Fire Bros. and auto scrolling levels will all be disabled. Using these ROMs isn't recommended unless a specific feature from them is desired.
+The ROMs below cannot take advantage of all of Level-Headed's features. Graphics, music, powerups, and ASM hacks such as Fire Bros. and auto scrolling levels will all be disabled. Using these ROMs is not recommended unless a specific feature from them is desired.
 
 ## Super Mario Bros. (E).nes
 The European version of SMB1. Works on PAL systems.

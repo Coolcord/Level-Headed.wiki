@@ -25,7 +25,7 @@ The European version of SMB1. Works on PAL systems.
 ROM | Supported MD5s
 ---------- | -----------
 Super Mario Bros. (E).nes | 673913a23cd612daf5ad32d4085e0760 ba39dde63ab209b1bc751e0535e72b18
-Super Mario Bros. + Duck Hunt (E).nes | 2ea868beaf5f4fe99e9f7faf8a602450 060DE4AEBBA021946AFCE82B9B73953F cfdb8c306f3f78dceee6adf8e7fb9785
+Super Mario Bros. + Duck Hunt (E).nes | 2ea868beaf5f4fe99e9f7faf8a602450 060de4aebba021946afce82b9b73953f cfdb8c306f3f78dceee6adf8e7fb9785
 Super Mario Bros. + Tetris + Nintendo World Cup (E) [!].nes | 20a38e902cbc051d389e78d260af7d45 690ef25921a067c03218e473c3ba05f6
 
 ## Super Mario Bros. (J).fds

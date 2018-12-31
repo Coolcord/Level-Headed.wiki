@@ -26,7 +26,7 @@ ROM | Supported MD5s
 ---------- | -----------
 Super Mario Bros. (E).nes | 673913a23cd612daf5ad32d4085e0760 ba39dde63ab209b1bc751e0535e72b18
 Super Mario Bros. + Duck Hunt (E).nes | 2ea868beaf5f4fe99e9f7faf8a602450 060de4aebba021946afce82b9b73953f cfdb8c306f3f78dceee6adf8e7fb9785
-Super Mario Bros. + Tetris + Nintendo World Cup (E) [!].nes | 20a38e902cbc051d389e78d260af7d45 690ef25921a067c03218e473c3ba05f6
+Super Mario Bros. + Tetris + Nintendo World Cup (E).nes | 20a38e902cbc051d389e78d260af7d45 690ef25921a067c03218e473c3ba05f6 3c3fb2cf7444040ef118946324b74e57 82fe72b2437d871ba4057e574307d204
 
 ## Super Mario Bros. (J).fds
 The Famicom version of SMB1. Works with the Japanese Famicom Disk System.

@@ -6,7 +6,7 @@ The ROMs below are recommended to be used with Level-Headed, as they can take ad
 ## Super Mario Bros. (JU).nes
 The standard American and Japanese release of SMB1.
 
-ROM | Headered and Unheadered MD5s
+ROM | Supported MD5s
 ---------- | -----------
 Super Mario Bros. (JU) (PRG0) [!].nes | 811b027eaf99c2def7b933c5208636de 8e3630186e35d477231bf8fd50e54cdd
 Super Mario Bros. (JU) (PRG0) [t1].nes | a16ca8616cbf958123cda92b152463f0 9b0c5d684a7f2994ec4e762b724772bd
@@ -22,22 +22,22 @@ The ROMs below cannot take advantage of all of Level-Headed's features. Graphics
 ## Super Mario Bros. (E).nes
 The European version of SMB1. Works on PAL systems.
 
-ROM | Headered and Unheadered MD5s
+ROM | Supported MD5s
 ---------- | -----------
 Super Mario Bros. (E).nes | 673913a23cd612daf5ad32d4085e0760 ba39dde63ab209b1bc751e0535e72b18
-Super Mario Bros. + Duck Hunt (E).nes | 2ea868beaf5f4fe99e9f7faf8a602450 cfdb8c306f3f78dceee6adf8e7fb9785
+Super Mario Bros. + Duck Hunt (E).nes | 2ea868beaf5f4fe99e9f7faf8a602450 060DE4AEBBA021946AFCE82B9B73953F cfdb8c306f3f78dceee6adf8e7fb9785
 Super Mario Bros. + Tetris + Nintendo World Cup (E) [!].nes | 20a38e902cbc051d389e78d260af7d45 690ef25921a067c03218e473c3ba05f6
 
 ## Super Mario Bros. (J).fds
 The Famicom version of SMB1. Works with the Japanese Famicom Disk System.
 
-ROM | Headered and Unheadered MD5s
+ROM | Supported MD5s
 ---------- | -----------
 Super Mario Bros. (J).fds | 843029f1ef5b25ba6555df35acbe7ee5 dd2d0bbf6df79b886e28b5e31d74431a
 
 ## Simultaneous Co-op v1.0 (by Corpse Grinder and TI).nes
 A ROM hack of SMB1 which adds simultaneous multiplayer co-op. The hack can be found [here](https://www.romhacking.net/hacks/4180/).
 
-ROM | Headered MD5
+ROM | Supported MD5s
 ---------- | -----------
 Simultaneous Co-op v1.0 (by Corpse Grinder and TI).nes | 2762bb0822dfd58a0bd5c538c0ca91d0

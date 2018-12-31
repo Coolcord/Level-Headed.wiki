@@ -15,6 +15,7 @@ Super Mario Bros. (JU) (PRG1).nes | 94ede9347c1416105f1c08ec26b5b73a d7176817cde
 Super Mario Bros. (PC10).nes | 5666346b4118f998639edbe69eef4ac1 92e3732a7e98d5751014916cfb1d9348
 Super Mario Bros. + Duck Hunt (U).nes | 1306a0286248a0851005464d7ec8d785 d821fb982ce47299fdb08a027ec0b8be
 Super Mario Bros. + Duck Hunt + World Class Track Meet (U).nes | 87f93e3f88563bcf4355ef1384a00521 5f11fc50bfc5d164188cae495f59eb65 2041ef14c3d0f86b62e424f28bf6db2a 16aed4ec9dc1826e925b7fbe797fbe1b
+25th Anniversary Super Mario Bros. (J) (Promo, Virtual Console) | 8360a3e495952a2573e041c05ac536b2 0e2be2324567ecbc373d9ef562dac8b9
 
 # Partial Support
 The ROMs below cannot take advantage of all of Level-Headed's features. Graphics, music, powerups, and ASM hacks such as Fire Bros. and auto scrolling levels will all be disabled. Using these ROMs is not recommended unless a specific feature from them is desired.
@@ -27,6 +28,7 @@ ROM | Supported MD5s
 Super Mario Bros. (E).nes | 673913a23cd612daf5ad32d4085e0760 ba39dde63ab209b1bc751e0535e72b18
 Super Mario Bros. + Duck Hunt (E).nes | 2ea868beaf5f4fe99e9f7faf8a602450 060de4aebba021946afce82b9b73953f cfdb8c306f3f78dceee6adf8e7fb9785
 Super Mario Bros. + Tetris + Nintendo World Cup (E).nes | 20a38e902cbc051d389e78d260af7d45 690ef25921a067c03218e473c3ba05f6 3c3fb2cf7444040ef118946324b74e57 82fe72b2437d871ba4057e574307d204
+25th Anniversary Super Mario Bros. (E) (Promo, Virtual Console) | a1c90521279b33ebf695d4565551fee6 e84b0860bd333b2f0c5286936b9fb796
 
 ## Super Mario Bros. (J).fds
 The Famicom version of SMB1. Works with the Japanese Famicom Disk System.

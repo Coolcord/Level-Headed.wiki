@@ -14,7 +14,7 @@ Super Mario Bros. (JU) (PRG0) [t2].nes | c4a93b55547ffd7998328067e23dc62b 06a7fc
 Super Mario Bros. (JU) (PRG1).nes | 94ede9347c1416105f1c08ec26b5b73a d7176817cde28ce3f6589b5e833089a4
 Super Mario Bros. (PC10).nes | 5666346b4118f998639edbe69eef4ac1 92e3732a7e98d5751014916cfb1d9348
 Super Mario Bros. + Duck Hunt (U).nes | 1306a0286248a0851005464d7ec8d785 d821fb982ce47299fdb08a027ec0b8be
-Super Mario Bros. + Duck Hunt + World Class Track Meet (U).nes | 87f93e3f88563bcf4355ef1384a00521 5f11fc50bfc5d164188cae495f59eb65
+Super Mario Bros. + Duck Hunt + World Class Track Meet (U).nes | 87f93e3f88563bcf4355ef1384a00521 5f11fc50bfc5d164188cae495f59eb65 2041ef14c3d0f86b62e424f28bf6db2a 16aed4ec9dc1826e925b7fbe797fbe1b
 
 # Partial Support
 The ROMs below cannot take advantage of all of Level-Headed's features. Graphics, music, powerups, and ASM hacks such as Fire Bros. and auto scrolling levels will all be disabled. Using these ROMs is not recommended unless a specific feature from them is desired.

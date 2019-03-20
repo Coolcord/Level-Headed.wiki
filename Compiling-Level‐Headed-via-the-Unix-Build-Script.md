@@ -5,7 +5,7 @@ The [Unix Build Script](https://raw.githubusercontent.com/Coolcord/Level-Headed/
 Windows users can run the build script via a Unix environment such as [msys2](http://www.msys2.org/). Many Unix environments will have their own package managers (e.g. msys2 uses pacman), allowing for easy install of Qt, git, and wget.
 
 ## Mac
-The build script is untested on Apple devices, but it should (hopefully) work if all dependencies are installed.
+The build script is untested on Apple devices, but it should (hopefully) work if all dependencies are installed. The dependencies can be install with [brew](https://brew.sh/).
 
 ## Linux
 Linux users should be able to find Qt, git, and wget in their package repository. Simply install them with your distribution's package manager (aptitude, pacman, etc.).

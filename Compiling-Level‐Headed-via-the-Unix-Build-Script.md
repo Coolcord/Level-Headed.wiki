@@ -1,5 +1,5 @@
 # Preparing the Environment
-The [Unix build script](https://raw.githubusercontent.com/Coolcord/Level-Headed/master/Level-Headed/Build_Scripts/Unix/Compile_Level-Headed.sh) requires that both Qt and Git are installed. Wget is also recommended for downloading the build script, but it is not required. Once the dependencies are installed, simply download and run the script.
+The [Unix Build Script](https://raw.githubusercontent.com/Coolcord/Level-Headed/master/Level-Headed/Build_Scripts/Unix/Compile_Level-Headed.sh) requires that both Qt and Git are installed. Wget is also recommended for downloading the build script, but it is not required. Once the dependencies are installed, simply download and run the script.
 
 ## Windows
 Windows users can run the build script via a Unix environment such as [msys2](http://www.msys2.org/). Many Unix environments will have their own package managers (e.g. msys2 uses pacman), allowing for easy install of Qt, git, and wget.

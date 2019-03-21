@@ -12,6 +12,7 @@ Super Mario Bros. (JU) (PRG0) [!].nes | 811b027eaf99c2def7b933c5208636de 8e36301
 Super Mario Bros. (JU) (PRG0) [t1].nes | a16ca8616cbf958123cda92b152463f0 9b0c5d684a7f2994ec4e762b724772bd
 Super Mario Bros. (JU) (PRG0) [t2].nes | c4a93b55547ffd7998328067e23dc62b 06a7fcc17b89e9a24cf5c262286727ae
 Super Mario Bros. (JU) (PRG1).nes | 94ede9347c1416105f1c08ec26b5b73a d7176817cde28ce3f6589b5e833089a4
+Super Mario Bros. (JU) [p1].nes | 4e4129535f4c25fbab4f2d33aa003e42 b36a755bbfdda7ca3716c4bebf885344
 Super Mario Bros. (PC10).nes | 5666346b4118f998639edbe69eef4ac1 92e3732a7e98d5751014916cfb1d9348
 Super Mario Bros. + Duck Hunt (U).nes | 1306a0286248a0851005464d7ec8d785 d821fb982ce47299fdb08a027ec0b8be
 Super Mario Bros. + Duck Hunt + World Class Track Meet (U).nes | 87f93e3f88563bcf4355ef1384a00521 5f11fc50bfc5d164188cae495f59eb65 2041ef14c3d0f86b62e424f28bf6db2a 16aed4ec9dc1826e925b7fbe797fbe1b

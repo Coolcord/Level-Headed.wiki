@@ -44,3 +44,10 @@ A ROM hack of SMB1 which adds simultaneous multiplayer co-op. The hack can be fo
 ROM | Supported MD5s
 ---------- | -----------
 Simultaneous Co-op v1.0 (by Corpse Grinder and TI).nes | 2762bb0822dfd58a0bd5c538c0ca91d0
+
+## Super Bill Kill v2.0 (Vs. Multiplayer) (by jeffXvX).nes
+A ROM hack of SMB1 which adds versus multiplayer. Player 1 controls Mario and Player 2 tries to kill Mario. When Player 2 presses A, the enemies on screen convert to Bullet Bills which can be moved up and down. The hack can be found [here](https://www.romhacking.net/hacks/4336/).
+
+ROM | Supported MD5s
+---------- | -----------
+Super Bill Kill v2.0 (Vs. Multiplayer) (by jeffXvX).nes | ff746b1bb7d5b6796f155246004cde4b

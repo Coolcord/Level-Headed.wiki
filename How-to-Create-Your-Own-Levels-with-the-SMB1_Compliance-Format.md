@@ -118,7 +118,7 @@ The following are all possible objects that can be written in the object section
 * **Horizontal_Coins x y length**
 * **Vertical_Bricks x y length**
 * **Vertical_Blocks x y length**
-* **Corral x y height**: In the SMB1 engine, these only work if the level has the "Underwater" attribute.
+* **Coral x y height**: In the SMB1 engine, these only work if the level has the "Underwater" attribute.
 * **Pipe x y height**: This object must have a height that ranges from 2 to 8.
 * **Enterable_Pipe x y height**: This object must have a height that range
 s from 2 to 8. For these to function properly, a pipe pointer will be necessary. Review the "Pipe_Pointer" enemy for more information.

@@ -82,7 +82,7 @@ Compliments allow for certain items to be used in a level. For example, bullet b
 _Possible Compliments: Trees, Mushrooms, Bullet_Bill_Turrets, Clouds_
 
 ### Time: 300
-Time simply sets the time limit in a level. A value of 0 should only be set to bonus areas, as setting it to 0 on a normal level will be an instant kill. As of v0.3.3, this value is in seconds.
+Time simply sets the time limit in a level. A value of 0 should only be set to bonus areas, as setting it to 0 on a normal level will be an instant kill.
 
 _Possible Times: 0, 200, 300, 400_
 

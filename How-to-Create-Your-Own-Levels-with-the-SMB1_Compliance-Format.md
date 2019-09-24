@@ -82,9 +82,9 @@ Compliments allow for certain items to be used in a level. For example, bullet b
 _Possible Compliments: Trees, Mushrooms, Bullet_Bill_Turrets, Clouds_
 
 ### Time: 300
-Time simply sets the time limit in a level. A value of 0 should only be set to bonus areas, as setting it to 0 on a normal level will be an instant kill. As of v0.3.0, this value is in seconds.
+Time simply sets the time limit in a level. A value of 0 should only be set to bonus areas, as setting it to 0 on a normal level will be an instant kill. As of v0.3.3, this value is in seconds.
 
-_Possible Times: 0, 100, 200, 300_
+_Possible Times: 0, 200, 300, 400_
 
 ### Midpoint: 12
 Midpoints determine at what page the player will spawn when they die. Keep in mind that 1 page = 16 blocks. It is also important to note that the player will spawn between 3 and 4 blocks into this page at y coordinate 10 (ground level). As of v0.2.0, midpoints have been dropped from the SMB1_Compliance Generator. However, you can still add them in by hand via this setting.

@@ -202,6 +202,8 @@ Randomly Generated on Wednesday, November 19, 2014, at 02:08:51 PM.
 # Number of Worlds in the ROM, which determines at which world to end the game.
 # This can be any value in the range from 1 to 8
 Number_of_Worlds: 2
+Number_of_Levels_per_World: 4
+Exceeds_Vertical_Object_Limit: False
 ======================================================================
 # Object Move Table
 Underwater_Castle World_1_Level_1 8
@@ -286,6 +288,9 @@ WORLD_6_LEVEL_1
 WORLD_8_LEVEL_3
 WORLD_8_LEVEL_4 "Level_2_3.lvl"
 WORLD_5_LEVEL_2 "Level_2_4.lvl"
+======================================================================
+# Bonus Areas
+# Additonal areas (usually accessed by pipes) go here
 ======================================================================
 ```
 First off, it's important to note that the filename of the .map file must match the game name (e.g. "SMB1.map"). Levels must be placed into Level-Headed's Levels folder under the "SMB1" directory.

@@ -3,6 +3,9 @@ _[SMB Utility](http://www.romhacking.net/utilities/178/) is a great level editor
 # Introduction
 Using “SMB1 Compliance” scripts, scripters can make their own levels for SMB1, using Level-Headed as a compiler. There are two different types of scripts that this version of Level-Headed makes use of. The first and main scripts are the “.lvl” scripts. These will be compatible across multiple games in the future. A single “.lvl” script is simply a level for Level-Headed. The second type of scripts are the “.map” scripts. These scripts will be specific to each game. “.map” scripts are used to tell Level-Headed where to put the levels created from the “.lvl” files into the new game.
 
+# Accessing .LVLS Files
+All ".lvl" scripts are stored inside of a ".lvls" file. These ".lvls" files are simply [Sequential Archives](https://github.com/Coolcord/Sequential_Archive) that use the ".lvls" extension. To access the level scripts inside of these ".lvls" files, simply unpack the ".lvls" file with [SAM (Sequential Archive Manager)](https://github.com/Coolcord/Sequential_Archive/releases). When you are ready to use the level scripts with Level-Headed again, simply pack the level scripts with SAM and put the resulting file into Level-Headed's Levels/SMB1 folder. Make sure to rename the resulting packed file to have a file extension of ".lvls", as Level-Headed will ignore files with any other extension (such as ".sa").
+
 # Sample .LVL File
 To start off, here is a sample "SMB1 Compliance .LVL" script. Notice that each section is separated by a series of "===". Every "SMB1 Compliance .LVL" script starts with the line "SMB1_Compliance_Level", followed by 4 sections.
 ```

@@ -290,7 +290,7 @@ WORLD_8_LEVEL_4 "Level_2_3.lvl"
 WORLD_5_LEVEL_2 "Level_2_4.lvl"
 ======================================================================
 # Bonus Areas
-# Additonal areas (usually accessed by pipes) go here
+# Additional areas (usually accessed by pipes) go here
 ======================================================================
 ```
 First off, it's important to note that the filename of the .map file must match the game name (e.g. "SMB1.map"). Levels must be placed into Level-Headed's Levels folder under the "SMB1" directory.

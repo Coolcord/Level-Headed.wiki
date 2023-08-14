@@ -1,6 +1,6 @@
 # Preparing the Environment
 The [Unix Build Script](https://raw.githubusercontent.com/Coolcord/Level-Headed/master/Level-Headed/Build_Scripts/Unix/Compile_Level-Headed.sh) requires the following dependencies:
-* Qt5
+* Qt5 for stable (or Qt6 for latest)
 * git
 * wget (optional: for downloading the build script via command line)
 
@@ -22,7 +22,7 @@ If the build script doesn't work properly on your device, it is recommended to [
 
 To make a stable build, open a bash terminal and paste the following command:
 ```
-wget https://raw.githubusercontent.com/Coolcord/Level-Headed/master/Level-Headed/Build_Scripts/Unix/Compile_Level-Headed.sh && sh ./Compile_Level-Headed.sh; rm ./Compile_Level-Headed.sh
+wget https://raw.githubusercontent.com/Coolcord/Level-Headed/master/Level-Headed/Build_Scripts/Unix/Compile_Level-Headed.sh -O ./Compile_Level-Headed.sh && sh ./Compile_Level-Headed.sh; rm ./Compile_Level-Headed.sh
 ```
 This will download the build script and run it to compile Level-Headed. When it is complete, there should be a new folder ./Level-Headed/ where all of the compiled files will be placed.
 
@@ -32,5 +32,5 @@ By default, the build script will use stable code. Passing the argument "latest"
 
 To make a build with the latest source code, open a bash terminal and paste the following command:
 ```
-wget https://raw.githubusercontent.com/Coolcord/Level-Headed/master/Level-Headed/Build_Scripts/Unix/Compile_Level-Headed.sh && sh ./Compile_Level-Headed.sh latest; rm ./Compile_Level-Headed.sh
+wget https://raw.githubusercontent.com/Coolcord/Level-Headed/master/Level-Headed/Build_Scripts/Unix/Compile_Level-Headed.sh -O ./Compile_Level-Headed.sh && sh ./Compile_Level-Headed.sh latest; rm ./Compile_Level-Headed.sh
 ```

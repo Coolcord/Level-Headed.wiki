@@ -1,6 +1,6 @@
 # Preparing the Environment
 The [Unix Build Script](https://raw.githubusercontent.com/Coolcord/Level-Headed/master/Level-Headed/Build_Scripts/Unix/Compile_Level-Headed.sh) requires the following dependencies:
-* Qt5 for stable (or Qt6 for latest)
+* Qt5 (or Qt6 for latest)
 * git
 * wget (optional: for downloading the build script via command line)
 

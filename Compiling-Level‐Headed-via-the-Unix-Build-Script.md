@@ -1,11 +1,11 @@
 # Preparing the Environment
 The [Unix Build Script](https://raw.githubusercontent.com/Coolcord/Level-Headed/master/Level-Headed/Build_Scripts/Unix/Compile_Level-Headed.sh) requires the following dependencies:
-* Qt5 (or Qt6 for latest)
+* Qt6
 * git
 * wget (optional: for downloading the build script via command line)
 
 ## Windows
-Windows users can run the build script via a Unix environment such as [msys2](http://www.msys2.org/). Many Unix environments will have their own package managers (e.g. msys2 uses pacman), allowing for easy install of the dependencies.
+Windows users can run the build script via a Unix environment such as [msys2](http://www.msys2.org/). Many Unix environments will have their own package managers (e.g. msys2 uses pacman), allowing for easy install of the dependencies. If this build script is run within a msys2 (MinGW) environment, then the build script will automatically search for the necessary dependencies and automatically install them.
 
 ## Mac
 The build script is untested on Apple devices, but it should (hopefully) work if all dependencies are installed. The dependencies can be installed with [Homebrew](https://brew.sh/).
